@@ -79,7 +79,7 @@ All four use **first-visit MC** for lower variance
 
 ```bash
 # clone repository
-git clone https://github.com/elsayedelmandoh/cisc-856-assignment-2
+git clone https://github.com/elsayedelmandoh/cisc856-monte-carlo-control
 cd cisc-856-assignment-2
 
 # create environment
